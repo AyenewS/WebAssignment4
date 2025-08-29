@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Dev Assignment 4: CSS Layouts & Responsive Web Design</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>Visit Ethiopia</h1>
+  </header>
+
+  <!-- Navigation (Flexbox) -->
+  <nav class="nav">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Layout (Grid) -->
+  <main class="grid-container">
+    <section class="content">
+      <h2>Welcome</h2>
+      <p>
+        Visit Ethiopia revolutionize tourism in Ethiopia through smart, 
+        data-driven, and user-centric travel experiences.
+      </p>
+
+      <!-- Flexbox cards -->
+      <div class="card-container">
+        <div class="card">
+          <h3>Mission</h3>
+          <p>revolutionize tourism in Ethiopia through smart, 
+        data-driven, and user-centric travel experiences.</p>
+        </div>
+        <div class="card">
+          <h3>Vision</h3>
+          <p>To become the go-to digital platform for 
+            travelers seeking tailored, sustainable, and immersive Ethiopian adventures.</p>
+        </div>
+        <div class="card">
+          <h3>Core Values</h3>
+          <p>Cards adjust and stack on smaller screens.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <ul>
+        <li>Quick Links</li>
+        <li>Resources</li>
+        <li>Tips</li>
+      </ul>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 My Responsive Site</p>
+  </footer>
+</body>
+</html>
